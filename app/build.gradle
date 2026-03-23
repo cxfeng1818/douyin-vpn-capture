@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.douyin.vpncapture'
+    compileSdk 33
+    
+    defaultConfig {
+        applicationId "com.douyin.vpncapture"
+        minSdk 24
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+    }
+}

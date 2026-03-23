@@ -1,0 +1,7 @@
+#Mon Mar 23 20:28:25 GMT+08:00 2026
+base.1=/Users/keane/.openclaw/workspace/douyin-vpn-capture/app/build/intermediates/dex/debug/mergeProjectDexDebug/3/classes.dex
+path.1=3/classes.dex
+base.0=/Users/keane/.openclaw/workspace/douyin-vpn-capture/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
+renamed.1=classes2.dex
+renamed.0=classes.dex
+path.0=0/classes.dex
